@@ -1,0 +1,108 @@
+/**
+ * @name Slough House
+ * @description Paper, tobacco and stamp ink for Discord.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #141306;
+    --text-1: #efdcb0;
+    --text-2: #efdcb0;
+    --text-3: #efdcb0;
+    --text-4: #e0cb98;
+    --text-5: #e0cb98;
+    --bg-1: #4a4512;
+    --bg-2: #2b290d;
+    --bg-3: #1a1907;
+    --bg-4: #141306;
+    --hover: #2b290d;
+    --active: #2b290d;
+    --active-2: #2b290d;
+    --message-hover: #2b290d;
+    --accent-new: #b5a73c;
+    --accent-1: #b5a73c;
+    --accent-2: #b5a73c;
+    --accent-3: #b5a73c;
+    --accent-4: #b5a73c;
+    --accent-5: #b5a73c;
+    --red-1: #f07355;
+    --red-2: #f07355;
+    --red-3: #f07355;
+    --red-4: #f07355;
+    --red-5: #f07355;
+    --green-1: #b5a73c;
+    --green-2: #b5a73c;
+    --green-3: #b5a73c;
+    --green-4: #b5a73c;
+    --green-5: #b5a73c;
+    --blue-1: #68a098;
+    --blue-2: #68a098;
+    --blue-3: #68a098;
+    --blue-4: #68a098;
+    --blue-5: #68a098;
+    --yellow-1: #d9bd6a;
+    --yellow-2: #d9bd6a;
+    --yellow-3: #d9bd6a;
+    --yellow-4: #d9bd6a;
+    --yellow-5: #d9bd6a;
+    --purple-1: #c98568;
+    --purple-2: #c98568;
+    --purple-3: #c98568;
+    --purple-4: #c98568;
+    --purple-5: #c98568;
+    --button-outline-brand-background-hover: #2b290d;
+    --button-outline-brand-border-active: #b5a73c;
+    --control-brand-foreground-new: #b5a73c;
+    --control-secondary-background-active: #2b290d;
+    --control-critical-secondary-background-active: #2b290d;
+    --control-overlay-secondary-background-active: #2b290d;
+    --control-overlay-secondary-background-default: #2b290d;
+    --control-overlay-secondary-background-hover: #2b290d;
+    --redesign-button-active-background: #b5a73c;
+    --redesign-button-active-pressed-background: #b5a73c;
+    --redesign-button-active-text: #141306;
+    --redesign-button-danger-background: #f07355;
+    --redesign-button-destructive-background: #f07355;
+    --redesign-button-destructive-pressed-background: #f07355;
+    --redesign-button-destructive-text: #141306;
+    --redesign-button-overlay-alpha-background: #2b290d;
+    --redesign-button-overlay-alpha-pressed-background: #2b290d;
+    --redesign-button-overlay-alpha-text: #fbefd0;
+    --redesign-button-positive-background: #b5a73c;
+    --redesign-button-premium-primary-pink-for-gradient: #b5a73c;
+    --redesign-button-premium-primary-pressed-background: #b5a73c;
+    --redesign-button-premium-primary-purple-for-gradient: #b5a73c;
+    --redesign-button-premium-primary-purple-for-gradient-2: #b5a73c;
+    --redesign-button-primary-alt-border: #b5a73c;
+    --redesign-button-primary-background: #b5a73c;
+    --redesign-button-primary-overlay-background: #2b290d;
+    --redesign-button-primary-overlay-pressed-background: #2b290d;
+    --redesign-button-primary-overlay-text: #fbefd0;
+    --redesign-button-primary-pressed-background: #b5a73c;
+    --redesign-button-primary-text: #141306;
+    --redesign-button-secondary-background: #2b290d;
+    --redesign-button-secondary-border: #b5a73c;
+    --redesign-button-secondary-overlay-background: #2b290d;
+    --redesign-button-secondary-overlay-pressed-background: #2b290d;
+    --redesign-button-secondary-overlay-text: #fbefd0;
+    --redesign-button-secondary-pressed-background: #2b290d;
+    --redesign-button-secondary-pressed-border: #b5a73c;
+    --redesign-button-secondary-text: #fbefd0;
+    --redesign-button-selected-background: #2b290d;
+    --redesign-button-selected-pressed-background: #2b290d;
+    --redesign-button-selected-text: #fbefd0;
+    --redesign-button-tertiary-background: #2b290d;
+    --redesign-button-tertiary-pressed-background: #2b290d;
+    --redesign-button-tertiary-pressed-text: #fbefd0;
+    --redesign-button-tertiary-text: #fbefd0;
+}

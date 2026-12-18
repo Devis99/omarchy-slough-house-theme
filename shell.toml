@@ -1,0 +1,144 @@
+# Slough House: paper, tobacco and a rubber stamp.
+
+[bar]
+background       = "#141306"
+background-alpha = 1.0
+text = "#efdcb0"
+active           = "#ecd58c"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(d2452c)"
+active-border-foreground = "rgb(d2452c)"
+
+[controls]
+normal-color        = "#efdcb0"
+normal-fill-alpha   = 0.04
+normal-border       = "#948c5c"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#fbefd0"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#b5a73c"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#fbefd0"
+focus-fill-alpha   = 0.08
+focus-border       = "#e0553a"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#efdcb0"
+selected-fill-alpha   = 0.16
+selected-border       = "#e0553a"
+selected-border-width = 1
+selected-border-alpha = 1.0
+
+pressed-color = "#fbefd0"
+pressed-fill-alpha   = 0.18
+selection-color      = "#e0553a"
+selection-fill-alpha = 0.16
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#141306"
+background-alpha = 1.0
+text             = "#efdcb0"
+border = "#857d4c"
+border-alpha = 0.55
+border-width     = 1
+
+[tooltip]
+background       = "#141306"
+background-alpha = 1.0
+text             = "#efdcb0"
+border = "#857d4c"
+border-alpha = 0.55
+border-width     = 1
+
+[notifications]
+background       = "#141306"
+background-alpha = 1.0
+text             = "#efdcb0"
+border = "#857d4c"
+border-alpha = 0.55
+border-width     = 1
+countdown        = "#e0553a"
+
+[launcher]
+background                = "#141306"
+background-alpha = 1.0
+text                      = "#fbefd0"
+border = "#857d4c"
+border-alpha = 0.55
+border-width              = 1
+scrim                     = "#100f08"
+scrim-alpha               = 0.66
+selected-background = "#2b290d"
+selected-background-alpha = 1.0
+selected-text = "#fbefd0"
+selected-border           = "#e0553a"
+selected-border-alpha     = 1.0
+selected-border-width = 2
+
+[menu]
+background                = "#141306"
+background-alpha = 1.0
+text                      = "#fbefd0"
+border = "#857d4c"
+border-alpha = 0.55
+border-width              = 1
+scrim                     = "#100f08"
+scrim-alpha               = 0.66
+selected-background = "#2b290d"
+selected-background-alpha = 1.0
+selected-text = "#fbefd0"
+selected-border           = "#e0553a"
+selected-border-alpha     = 1.0
+selected-border-width = 2
+
+[polkit]
+background       = "#141306"
+background-alpha = 1.0
+text             = "#efdcb0"
+text-error       = "#f07355"
+border = "#857d4c"
+border-error     = "#f07355"
+border-alpha = 0.55
+border-width     = 1
+scrim            = "#100f08"
+scrim-alpha      = 0.66
+accent           = "#b5a73c"
+
+[lock]
+background       = "#141306"
+background-alpha = 1.0
+text             = "#efdcb0"
+placeholder      = "#948c5c"
+text-error       = "#f07355"
+border = "#857d4c"
+border-active    = "#e0553a"
+border-error     = "#f07355"
+border-alpha = 0.55
+border-width     = 1
+selection        = "#e0553a"
+selection-alpha  = 0.82
+
+[image-picker]
+scrim                   = "#100f08"
+scrim-alpha             = 0.58
+text                    = "#efdcb0"
+selected-border         = "#e0553a"
+selected-border-alpha   = 0.92
+unselected-border       = "#948c5c"
+unselected-border-alpha = 0.48

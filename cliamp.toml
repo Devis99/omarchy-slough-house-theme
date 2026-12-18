@@ -1,0 +1,8 @@
+# cliamp theme - Slough House
+# thpm:cliamp-use-native
+accent = "#b5a73c"
+bright_fg = "#fbefd0"
+fg = "#948c5c"
+green = "#68a098"
+yellow = "#d9bd6a"
+red = "#f07355"
