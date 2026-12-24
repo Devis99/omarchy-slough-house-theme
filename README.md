@@ -1,5 +1,7 @@
 <h1 align="center">Slough House</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/slough-house"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>A Slow Horses desktop, printed like a worn spy paperback.</b><br>Old files, tobacco, rain, and one red rubber stamp.</p>
 
 ![Slough House Omarchy theme preview](preview.png)
